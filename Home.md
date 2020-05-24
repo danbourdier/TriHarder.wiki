@@ -5,3 +5,7 @@ Welcome to the Kombucha With Friends wiki!
 
 * [Schema](https://github.com/danbourdier/KombuchaWithFriends/wiki/Schema)
 
+* [Backend Routes](https://github.com/danbourdier/KombuchaWithFriends/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/danbourdier/KombuchaWithFriends/wiki/Frontend-Routes)
+

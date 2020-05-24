@@ -13,6 +13,7 @@ Kombucha With Strangers is a Tea With Strangers clone that allows people to conn
 
 ### 4. Profile
 * Users have their own page displaying scheduled meetups they are attending/hosting
+* Users can add delete meetups.
 * The User has access to their account details page to change/update information.
 
 ### 5. Hosting

@@ -9,3 +9,4 @@ Welcome to the Kombucha With Friends wiki!
 
 * [Frontend Routes](https://github.com/danbourdier/KombuchaWithFriends/wiki/Frontend-Routes)
 
+* [Sample State](https://github.com/danbourdier/KombuchaWithFriends/wiki/Sample-State)

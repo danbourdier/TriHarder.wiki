@@ -21,3 +21,5 @@ Kombucha With Strangers is a Tea With Strangers clone that allows people to conn
 
 ### 6. Hotspots(BONUS)
 * Users/Hosts can see details of potential hangouts such as ratings and photos from previous Kombuchers.
+
+### 7. Production README

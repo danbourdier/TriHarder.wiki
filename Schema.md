@@ -7,6 +7,7 @@
 | `username`  | string  | not null, indexed, unique  |
 | `email`  |  string | not null, unique  |
 | `cell_number` | string | not null, unique |
+| `location` | string | not null |
 | `password_digest`  | string  |  not null |
 | `session_token`  | string  | not null, indexed, unique  |
 | `created_at`  | date_time  | not null  |
@@ -18,10 +19,11 @@
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
-| `name of Event`  | string  | not null, unique  |
-| `date Scheduled`  |  date_time | not null |
-| `location`  | string  |  not null, minimum length |
-| `number of Participants` | integer | not null |
+| `name_of_event`  | string  | not null, unique  |
+| `time_of_event` | date_time | not null, unique |
+| `date_scheduled`  |  date_time | not null |
+| `address`  | string  |  not null, minimum length |
+| `number_of_participants` | integer | not null |
 | `host_name` | string  | not null, unique, indexed, foreign_key  |
 | `host_email` | string  | not null, indexed, foreign_key |
 | `host_cell_number` | string | not null, indexed, foreign_key |

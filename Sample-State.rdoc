@@ -1,133 +1,151 @@
  {
    entities: {
-     comments: {
+     users: {
       1: {
         id: 1,
-        body: "splaaaaaaaaaaaaashhhh. That route was easy",
-        authorId: 2,
-        statusId: ,
-        routeId: 3,
-      },
+        email: "spartanRacer@gmail.com"
+        fname: "Leonidas",
+        lname: "OfSparta",
+        gender: "M",
+        location: "Greece",
+        birthDate: "05/05/0530",
+        authoredCommentsIds: [2],
+        },
       2: {
         id: 2,
-        body: "I am the King of routes",
-        authorId: 1,
-        statusId:  ,
-        routeId: 3,
-      },
+        email: "mythicalVoyagerCyclopsSlayer34@aol.com"
+        fname: "Odysseus",
+        lname: "OfIthaca",
+        gender: "M",
+        location: "Greece",
+        birthDate: "11/14/1225",
+        authoredCommentsIds: [3],
+        },
       3: {
         id: 3,
-        body: "Are you the GOAT?",
-        authorId: 3,
-        statusId:  ,
-        routeId: 1,
-      }
-      4: {
-        id: 4,
-        body: "... ...",
-        authorId: 4,
-        routeId: 1,
-      }
-      5: {
-        id: 5,
-        body: "Most Dominant coming through",
-        authorId: 1,
-        routeId: 1,
-      }
-      6: {
-        id: 6,
-        body: "Just ran 6 circles around here",
-        authorId: 3,
-        routeId: 2,
-      }
-    },
-    users: {
-      1: {
-        id: 1,
-        email: "www.shaqattack@gmail.com"
-        fname: "Shaquille",
-        lname: "O'Neal",
+        email: "maidenChaserTill25@yahoo.com"
+        fname: "Achilles",
+        lname: "OfGreece",
         gender: "M",
-        location: "United States",
-        birthDate: "03/06/1972",
+        location: "Thessaly",
+        birthDate: "04/12/1260",
         authoredCommentsIds: [1],
-      },
-      2: {
-        id: 2,
-        email: "www.BabyFacedAssassin@gmail.com"
-        fname: "Stephen",
-        lname: "Curry",
-        gender: "M",
-        location: "United States",
-        birthDate: "03/14/1988",        
-        authoredCommentsIds: [3],        
-      },
-      3: {
-        id: 3,
-        email: "www.theGOAT@gmail.com",
-        fname: "Michael",
-        lname: "Jordan",
-        gender: "M",
-        location: "United States",
-        birthDate: "02/17/1963",        
-        authoredCommentsIds: [1, 2],        
-      },
-      4: {
-        id: 4,
-        email: "www.theKING@gmail.com",
-        fname: "Lebron",
-        lname: "James",
-        gender: "M",
-        location: "United States",
-        birthDate: "12/30/1984",        
-        authoredCommentsIds: [1],        
-      },
-    },
-    routes: {
+        }, 
+     },
+     workouts: {
       1: {
         id: 1,
-        name: "Lakers United",
-        distance: '2',
+        name_of_workout: "Pompeii Speedrun"
+        time_of_event: "2.10",
         activity: "run",
-        creatorId: 4,        
-      },
+        distance: "26.2",
+        description: "Hydrate or Die",
+        start_point: "Marathon, Greece",
+        end_point: "Athens, Greece",
+        user_id: 1
+        },
+      2: {
+        name_of_workout: "Styx River Dip"
+        time_of_event: "5",
+        activity: "swim",
+        distance: "999",
+        description: "Don't drink the water",
+        start_point: "Feneos",
+        end_point: "Styx",
+        user_id: 2       
+        },
+      3: {
+        name_of_workout: "Inferno to Paradiso"
+        time_of_event: "168",
+        activity: "run",
+        distance: "588",
+        description: "From a little spark may burst a flame",
+        start_point: "First Circle of Hell",
+        end_point: "9th Sphere",
+        user_id: 3        
+        },
+    },
+    gear: {
+      1: {
+        id: 1,
+        brand: "Hermes",
+        model: 'Skywalker',
+        name: "trusty sandals",
+        mileage: 233,
+        user_id: 1,
+        retired: false
+        },
       2: {
         id: 2,
-        name: "The Greatest Route Of All Time",
-        distance: '6',
-        activity: "run",
-        creatorId: 3,          
-      },
+        brand: "Trismegistus",
+        model: 'Emerald Runners',
+        name: "hermit's trusty runners",
+        mileage: 999.99,
+        user_id: 2,
+        retired: false
+        },
       3: {
         id: 3,
-        name: "Windy City Trails",
-        distance: '3',
-        activity: "run",
-        creatorId: 2,        
-      },
+        brand: "Trojan",
+        model: 'OpenAnkle',
+        name: "lucky sandals",
+        mileage: 297,
+        user_id: 3,
+        retired: false
+        },
+    },
+    stats: {
+      1: {
+        id: 1,
+        total_distance: 588,
+        total_duration: 168,
+        total_workouts: 3,
+        total_calories: 83143.2,
+        weight: 166.4,
+        user_id: 1,
+        workout_ids: [3]
+        },
+      2: {
+        id: 2,
+        total_distance: 26.2,
+        total_duration: 4,
+        total_workouts: 1,
+        total_calories: 2600,
+        weight: 192.2,
+        user_id: 2,
+        workout_ids: [1]
+        },
+      3: {
+        id: 3,
+        total_distance: 999,
+        total_duration: 5,
+        total_workouts: 1,
+        total_calories: 1720,
+        weight: 150.00,
+        user_id: 3,
+        workout_ids: [2]
+        }
     },
     status: {
       1: {
         id: 1,
-        body: "I'm feeling like a King today!",
-        authorId: 4,
-      },
+        user_id: 3,
+        body: "Wouldn't have made it without a latin friend named Virgil's directions",
+        updated_at: 01/02/1292,
+        },
       2: {
         id: 2,
-        body: "I'm feeling like a GOAT today!",
-        authorId: 3,
-      },
+        user_id: 1,
+        body: "My are my hands so clammy",
+        updated_at: 09/23/0551,
+        },
       3: {
         id: 3,
-        body: "Barbecue chicken alert!",
-        authorId: 1,
-      },
-      1: {
-        id: 4,
-        body: "I CAN DO ALL THINGS!",
-        authorId: 2,
-       },
-     },
+        user_id: 2,
+        body: "OMG, I swallowed the water *__*",
+        updated_at: 05/17/1250,
+        },
+   },
    ui: {
      loading: true/false,
      modal: "login_screen",

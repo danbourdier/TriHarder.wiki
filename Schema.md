@@ -19,11 +19,11 @@
 * index on `username, unique: true`
 
 
-### `routes`
+### `workout`
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
-| `name_of_route`  | string  | not null, unique  |
+| `name_of_workout`  | string  | not null, unique  |
 | `time_of_event` | date_time | not null|
 | `activity` | string | not null |
 | `distance` | float | not null |
@@ -34,7 +34,7 @@
 | `created_at`  | date_time  | not null |
 | `updated_at`  | date_time  | not null |
 
-* index on `name_of_route, unique: true`
+* index on `name_of_workout, unique: true`
 * index on `user_id, unique: true`
 * index on `user_name, unique: true`
 * `user_id`, references `users`
@@ -64,12 +64,12 @@
 | `total_calories` | float | not null |
 | `weight` | float | not null |
 | `user_id` | integer | not null, indexed, foreign_key |
-| `route_id` | integer | not null, indexed, foreign_key |
+| `workout_id` | integer | not null, indexed, foreign_key |
 
 * index on `user_id`
 * `user_id` references `users`
-* `route_id` references `routes`
-* index on `route_id`
+* `workout_id` references `workouts`
+* index on `workout_id`
 
 ### `status`
 | Column name  | Data_type  |  Constraint |

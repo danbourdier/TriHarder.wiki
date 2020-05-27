@@ -39,7 +39,7 @@
 * index on `user_name, unique: true`
 * `user_id`, references `users`
 
-### `gears`
+### `gear`
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |

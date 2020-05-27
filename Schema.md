@@ -19,7 +19,7 @@
 * index on `username, unique: true`
 
 
-### `workout`
+### `workouts`
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
@@ -39,7 +39,7 @@
 * index on `user_name, unique: true`
 * `user_id`, references `users`
 
-### `gear`
+### `gears`
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |

@@ -1,4 +1,4 @@
-Welcome to the Kombucha With Friends wiki!
+Welcome to the TriHarder wiki!
 # Project Design Map
 
 * [MVP List](https://github.com/danbourdier/TriHarder/wiki/MVP-List)

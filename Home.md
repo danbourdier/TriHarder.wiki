@@ -10,3 +10,4 @@ Welcome to the TriHarder wiki!
 * [Frontend Routes](https://github.com/danbourdier/TriHarder/wiki/Frontend-Routes)
 
 * [Sample State](https://github.com/danbourdier/TriHarder/wiki/Sample-State)
+![](file:///Users/danielbourdier/Desktop/Screen%20Shot%202020-05-26%20at%209.31.30%20PM.png)

@@ -136,7 +136,7 @@
       2: {
         id: 2,
         user_id: 1,
-        body: "My are my hands so clammy",
+        body: "Why are my hands so clammqwcsfvk nkeASr",
         updated_at: 09/23/0551,
         },
       3: {
@@ -146,13 +146,86 @@
         updated_at: 05/17/1250,
         },
    },
-   ui: {
-     loading: true/false,
-     modal: "login_screen",
+   friends: {
+      1: {
+        id: 1,
+        friend_id: 2,
+        status_id: 3,
+        updated_at: 05/17/1250,
+        },
+      2: {
+        id: 2,
+        friend_id: 1,
+        status_id: 2,
+        updated_at: 09/23/0551,
+        },
+      3: {
+        id: 3,
+        friend_id: 3,
+        status_id: 1,
+        updated_at: 01/02/1292,
+        },
    },
-   errors: {
-     login: ["Incorrect username/password combination"],
-     commentForm: ["comment body cannot be blank"],
+   likes: {
+      1: {
+        id: 1,
+        liker_id: 2,
+        likee_id: 3,
+        comment_id: 1
+        },
+      2: {
+        id: 2,
+        liker_id: 1,
+        likee_id: 2,
+        comment_id: 2
+        },
+      3: {
+        id: 3,
+        liker_id: 3,
+        likee_id: 1,
+        comment_id: 2
+        },
    },
-   session: { currentUserId: 2 }
+   comments: {
+      1: {
+        id: 1,
+        author_id: 2,
+        parent_comment_id: 2,
+        liker_ids: [3],
+        likes: 1,
+        comment_ids: [1],
+        comments: 2,
+        body: "Guys, I'M SCARED i swallowed some of river water, I think i might die"
+        },
+      2: {
+        id: 2,
+        author_id: 3,
+        parent_comment_id: null,
+        liker_ids: [2],
+        likes: 2,
+        comment_ids: [1],
+        comments: 2,
+        body: "inferno? More like LAMEFERNO LOL!"
+        },
+      3: {
+        id: 3,
+        author_id: 3,
+        parent_comment_id: 1,
+        liker_ids: [],
+        likes: 2,
+        comment_ids: [1],
+        comments: 2,
+        body: "Chill odis, you will live"
+        },
+      4: {
+        id: 4,
+        author_id: 2,
+        parent_comment_id: 2,
+        liker_ids: [null],
+        likes: 0,
+        comment_ids: [null],
+        comments: 0,
+        body: " *hyperventilating noises* "
+        }
+    },
  }

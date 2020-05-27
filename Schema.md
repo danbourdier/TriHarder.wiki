@@ -82,3 +82,49 @@
 
 * `user_id` references `users`
 * index on `user_id`
+
+### `friends`
+| Column name  | Data_type  |  Constraint |
+|---|---|---|
+| `id`  |  integer |  not null, primary key |
+| `friend_id` | integer | not null, indexed, foreign_key |
+| `status_id` | integer | not null, indexed, foreign_key |
+| `created_at` | date_time | not null |
+| `updated_at` | date_time | not null |
+
+* `friend_id` references `users`
+* index on `friend_id`
+* `status_id` references `status`
+* index on `status_id`
+
+### `likes`
+| Column name  | Data_type  |  Constraint |
+|---|---|---|
+| `id`  |  integer |  not null, primary key |
+| `liker_id` | integer | not null, indexed, foreign_key |
+| `likee_id` | integer | not null, indexed, foreign_key |
+| `comment_id` | integer | not null, indexed, foreign_key |
+| `created_at` | date_time | not null |
+| `updated_at` | date_time | not null |
+
+* `liker_id` references `users`
+* index on `liker_id`
+* `likee_id` references `users`
+* index on `likee_id`
+* `comment_id` references `comments`
+* index on `comment_id`
+
+### `comments`
+| Column name  | Data_type  |  Constraint |
+|---|---|---|
+| `id`  |  integer |  not null, primary key |
+| `author_id` | integer | not null, indexed, foreign_key |
+| `liker_id` | integer | not null, indexed, foreign_key |
+| `body` | text | not null |
+| `created_at` | date_time | not null |
+| `updated_at` | date_time | not null |
+
+* `liker_id` references `users`
+* index on `liker_id`
+* `author_id` references `users`
+* index on `author_id`

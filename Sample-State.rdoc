@@ -233,7 +233,7 @@
     },
     errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    status: ["body doesn't meet minimum requirements"],
     },
-    session: { currentUserId: 25 }
+    session: { currentUserId: 3 }
  }

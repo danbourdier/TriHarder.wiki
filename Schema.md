@@ -24,8 +24,7 @@
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
 | `route`  | string  | not null, unique  |
-| `start_time_of_event` | date_time | not null|
-| `end_time_of_event` | date_time | not null|
+| `total_time_of_event` | date_time | not null|
 | `activity` | string | not null |
 | `distance` | float | not null |
 | `description` | text | not null |

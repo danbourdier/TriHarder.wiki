@@ -19,12 +19,13 @@
 * index on `username, unique: true`
 
 
-### `workouts`
+### `routes`
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
-| `name_of_workout`  | string  | not null, unique  |
-| `time_of_event` | date_time | not null|
+| `route`  | string  | not null, unique  |
+| `start_time_of_event` | date_time | not null|
+| `end_time_of_event` | date_time | not null|
 | `activity` | string | not null |
 | `distance` | float | not null |
 | `description` | text | not null |
@@ -34,12 +35,25 @@
 | `created_at`  | date_time  | not null |
 | `updated_at`  | date_time  | not null |
 
-* index on `name_of_workout, unique: true`
+* index on `name_of_route, unique: true`
 * index on `user_id, unique: true`
 * index on `user_name, unique: true`
 * `user_id`, references `users`
 
-### `gear`
+### `workouts`
+| Column name  | Data_type  |  Constraint |
+|---|---|---|
+| `id`  |  integer |  not null, primary key |
+| `completed_route`  | string  | not null, unique  |
+| `user_id`  | integer  | not null, indexed, foreign_key  |
+| `route_id`  | integer  | not null, indexed, foreign_key  |
+
+* index on `user_id, unique: true`
+* `user_id`, references `users`
+* index on `route_id, unique: true`
+* `route_id`, references `routes`
+
+### `gear`(BONUS)
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
@@ -68,8 +82,8 @@
 
 * index on `user_id`
 * `user_id` references `users`
-* `workout_id` references `workouts`
-* index on `workout_id`
+* `route_id` references `routes`
+* index on `route_id`
 
 ### `status`
 | Column name  | Data_type  |  Constraint |
@@ -97,7 +111,7 @@
 * `status_id` references `status`
 * index on `status_id`
 
-### `likes`
+### `likes`(BONUS)
 | Column name  | Data_type  |  Constraint |
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
@@ -119,12 +133,9 @@
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
 | `author_id` | integer | not null, indexed, foreign_key |
-| `liker_id` | integer | not null, indexed, foreign_key |
 | `body` | text | not null |
 | `created_at` | date_time | not null |
 | `updated_at` | date_time | not null |
 
-* `liker_id` references `users`
-* index on `liker_id`
 * `author_id` references `users`
 * index on `author_id`

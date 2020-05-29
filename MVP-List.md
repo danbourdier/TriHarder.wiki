@@ -1,4 +1,3 @@
-# MVP List
 Tri'Harder is a MapMyRun clone that seeks to give future rockstars(users) the opportunity to track, log, map, and compare their results from previous Tri' attempts. Users also have the option of sharing workout results so others can join for the opportunity to create lasting friendships.
 
 ### 1. Hosting on Heroku
@@ -24,7 +23,7 @@ Tri'Harder is a MapMyRun clone that seeks to give future rockstars(users) the op
 * Certain actions can only be performed if a user is logged in such as planning workouts or viewing dashboard.
 
 ### 7. Gear Tracker(BONUS)
-* Users have the marvelous ability to track their footwear, which automatically tracks mileage and shoe details.
+* Users have the marvelous ability to track the lifespan of their footwear, which tracks mileage and shoe details such as brand, and name.
 
 ### 8. Search and run local routes(BONUS)
 * Users can search for local routes in the city they are in.

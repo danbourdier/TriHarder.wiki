@@ -45,6 +45,7 @@
         user_id: 1
         },
       2: {
+        id: 2,
         name_of_route: "Styx River Dip"
         time_of_event: 5,
         activity: "swim",
@@ -55,6 +56,7 @@
         user_id: 2       
         },
       3: {
+        id: 3,
         name_of_route: "Inferno to Paradiso"
         time_of_event: 168,
         activity: "run",
@@ -92,6 +94,26 @@
         mileage: 297,
         user_id: 3,
         retired: false
+        },
+    },
+    workouts: {
+      1: {
+        id: 1,
+        completed_route: "Pompeii Speedrun",
+        user_id: 1,
+        route_id: 1
+        },
+     2: {
+        id: 2,
+        completed_route: "Styx River Dip",
+        user_id: 2,
+        route_id: 2
+        },
+     3: {
+        id: 3,
+        completed_route: "Inferno to Paradiso",
+        user_id: 3,
+        route_id: 3
         },
     },
     stats: {

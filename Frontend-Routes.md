@@ -10,10 +10,13 @@ The following nested routes under App will render our Presentational Components
 
 * `/`
   * `splash`
+
 * `/login`
   * `SessionForm`
+
 * `/signup`
   * `SessionForm`
+
 * `/home_page`
   * `/dashboard`
     * `RouteIndex`
@@ -26,6 +29,13 @@ The following nested routes under App will render our Presentational Components
   * `/stats`
     * `statsIndex`
       * `statsIndexItem`
+
+* `/route/new`
+  * `RouteForm`
+
 * `/friends`
   * `FriendIndex`
     * `FriendIndexItem`
+
+* `/searchFriends`
+  * `FriendSearchForm`

@@ -31,8 +31,12 @@ Backend Routes
 
 # Comment
 `GET /api/comments`-shows all comments of current user
+
 `GET /api/comments/:comment_id`-displays selected comment
+
 `POST /api/comments`-create a comment
+
 `PATCH /api/comments/:comment_id`-edit a comment
+
 `DELETE /api/comments/:comment_id`-remove a comment
 

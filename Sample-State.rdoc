@@ -32,11 +32,11 @@
         authoredCommentsIds: [1],
         }, 
      },
-     workouts: {
+     routes: {
       1: {
         id: 1,
-        name_of_workout: "Pompeii Speedrun"
-        time_of_event: "2.10",
+        name_of_route: "Pompeii Speedrun"
+        time_of_event: 2.10,
         activity: "run",
         distance: "26.2",
         description: "Hydrate or Die",
@@ -45,8 +45,8 @@
         user_id: 1
         },
       2: {
-        name_of_workout: "Styx River Dip"
-        time_of_event: "5",
+        name_of_route: "Styx River Dip"
+        time_of_event: 5,
         activity: "swim",
         distance: "999",
         description: "Don't drink the water",
@@ -55,8 +55,8 @@
         user_id: 2       
         },
       3: {
-        name_of_workout: "Inferno to Paradiso"
-        time_of_event: "168",
+        name_of_route: "Inferno to Paradiso"
+        time_of_event: 168,
         activity: "run",
         distance: "588",
         description: "From a little spark may burst a flame",
@@ -103,27 +103,27 @@
         total_calories: 83143.2,
         weight: 166.4,
         user_id: 1,
-        workout_ids: [3]
+        route_ids: [3]
         },
       2: {
         id: 2,
         total_distance: 26.2,
         total_duration: 4,
-        total_workouts: 1,
+        total_routes: 1,
         total_calories: 2600,
         weight: 192.2,
         user_id: 2,
-        workout_ids: [1]
+        route_ids: [1]
         },
       3: {
         id: 3,
         total_distance: 999,
         total_duration: 5,
-        total_workouts: 1,
+        total_routes: 1,
         total_calories: 1720,
         weight: 150.00,
         user_id: 3,
-        workout_ids: [2]
+        route_ids: [2]
         }
     },
     status: {
@@ -191,8 +191,6 @@
         id: 1,
         author_id: 2,
         parent_comment_id: 2,
-        liker_ids: [3],
-        likes: 1,
         comment_ids: [1],
         comments: 2,
         body: "Guys, I'M SCARED i swallowed some of river water, I think i might die"
@@ -201,8 +199,6 @@
         id: 2,
         author_id: 3,
         parent_comment_id: null,
-        liker_ids: [2],
-        likes: 2,
         comment_ids: [1],
         comments: 2,
         body: "inferno? More like LAMEFERNO LOL!"
@@ -211,8 +207,6 @@
         id: 3,
         author_id: 3,
         parent_comment_id: 1,
-        liker_ids: [],
-        likes: 2,
         comment_ids: [1],
         comments: 2,
         body: "Chill odis, you will live"
@@ -221,8 +215,6 @@
         id: 4,
         author_id: 2,
         parent_comment_id: 2,
-        liker_ids: [null],
-        likes: 0,
         comment_ids: [null],
         comments: 0,
         body: " *hyperventilating noises* "

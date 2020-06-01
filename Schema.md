@@ -44,6 +44,7 @@
 |---|---|---|
 | `id`  |  integer |  not null, primary key |
 | `completed_route`  | string  | not null, unique  |
+| `status_body` | text | not null, minimum length |
 | `user_id`  | integer  | not null, indexed, foreign_key  |
 | `route_id`  | integer  | not null, indexed, foreign_key  |
 
@@ -83,18 +84,6 @@
 * `user_id` references `users`
 * `route_id` references `routes`
 * index on `route_id`
-
-### `status`
-| Column name  | Data_type  |  Constraint |
-|---|---|---|
-| `id`  |  integer |  not null, primary key |
-| `user_id` | integer | not null, indexed, foreign_key |
-| `body` | text | not null, minimum length |
-| `created_at` | date_time | not null |
-| `updated_at` | date_time | not null |
-
-* `user_id` references `users`
-* index on `user_id`
 
 ### `friends`
 | Column name  | Data_type  |  Constraint |
